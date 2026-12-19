@@ -1,0 +1,138 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Customer Complaint Intelligence</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f0f4f9;color:#14283f;font:15px system-ui,Segoe UI,sans-serif}.wrap{max-width:1440px;margin:auto;padding:28px 35px}.mast{background:#132f49;color:white;padding:25px 28px;border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:22px}h1{font-size:29px;line-height:1.12;margin:8px 0 6px;letter-spacing:-.6px}.tag{font-size:11px;font-weight:700;letter-spacing:1.6px;color:#8fe1db}.sub{color:#d4e1ee;font-size:14px;max-width:920px}.stamp{font-size:12px;color:#d5e6ed;white-space:nowrap;text-align:right}.kpis,.charts{display:grid;gap:15px;margin-top:18px}.kpis{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}.charts{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi,.panel{background:white;border:1px solid #dce5ef;border-radius:13px;padding:16px 19px;box-shadow:0 3px 9px #17344d09}.kpi span{display:block;color:#52687d;font-size:13px;margin-bottom:8px}.kpi strong{font-size:29px;letter-spacing:-.6px;color:#125b63}.panel h2{font-size:17px;margin:0 0 4px}.panel img{width:100%;display:block}.details{margin-top:18px}.tablewrap{overflow:auto}.data{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}.data th,.data td{text-align:left;padding:9px 11px;border-bottom:1px solid #e8eef5}.data th{background:#eef4f8;color:#35506a}input{border:1px solid #cdd9e5;border-radius:7px;padding:8px 10px;margin:8px 0 12px;min-width:220px}footer{color:#556779;font-size:12px;margin:18px 0;text-align:center}@media(max-width:850px){.charts{grid-template-columns:1fr}.wrap{padding:14px}.mast{display:block}.stamp{text-align:left;margin-top:10px}}
+</style></head><body><div class="wrap"><header class="mast"><div><div class="tag">PORTFOLIO DEMONSTRATION</div><h1>AI Customer Complaint Intelligence</h1><div class="sub">Synthetic support tickets • classification, sentiment and resolution trends</div></div><div class="stamp">SYNTHETIC DEMO DATA<br>Reproducible reference build</div></header><div class="kpis"><section class="kpi"><span>Tickets</span><strong>360</strong></section><section class="kpi"><span>Holdout accuracy</span><strong>100.0%</strong></section><section class="kpi"><span>Mean resolution</span><strong>14.8 h</strong></section><section class="kpi"><span>Negative tickets</span><strong>67.2%</strong></section></div><div class="charts"><section class="panel"><h2>Complaints by category</h2><img src="chart_1.png" alt="Complaints by category"></section><section class="panel"><h2>Monthly complaint volume</h2><img src="chart_2.png" alt="Monthly complaint volume"></section></div><section class="panel details"><h2>Inspect sample records</h2><input id="filter" placeholder="Filter visible rows" aria-label="Filter sample records"><div class="tablewrap"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>ticket_id</th>
+      <th>month</th>
+      <th>region</th>
+      <th>message</th>
+      <th>actual_category</th>
+      <th>resolution_hours</th>
+      <th>predicted_category</th>
+      <th>sentiment</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>2026-03-01</td>
+      <td>West</td>
+      <td>very frustrated unexpected fee</td>
+      <td>Billing</td>
+      <td>22.600</td>
+      <td>Billing</td>
+      <td>Negative</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>2026-05-01</td>
+      <td>West</td>
+      <td>please check no reply</td>
+      <td>Support</td>
+      <td>13.200</td>
+      <td>Support</td>
+      <td>Neutral</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>2026-05-01</td>
+      <td>East</td>
+      <td>thank you for resolving long wait</td>
+      <td>Support</td>
+      <td>24.800</td>
+      <td>Support</td>
+      <td>Positive</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>2026-06-01</td>
+      <td>North</td>
+      <td>very frustrated package late</td>
+      <td>Delivery</td>
+      <td>21.900</td>
+      <td>Delivery</td>
+      <td>Negative</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>2026-01-01</td>
+      <td>West</td>
+      <td>very frustrated unexpected fee</td>
+      <td>Billing</td>
+      <td>12.100</td>
+      <td>Billing</td>
+      <td>Negative</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>2026-03-01</td>
+      <td>North</td>
+      <td>very frustrated broken item</td>
+      <td>Product</td>
+      <td>17.000</td>
+      <td>Product</td>
+      <td>Negative</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>2026-03-01</td>
+      <td>South</td>
+      <td>thank you for resolving damaged goods</td>
+      <td>Product</td>
+      <td>7.700</td>
+      <td>Product</td>
+      <td>Positive</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>2026-05-01</td>
+      <td>South</td>
+      <td>very frustrated broken item</td>
+      <td>Product</td>
+      <td>7.700</td>
+      <td>Product</td>
+      <td>Negative</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>2026-04-01</td>
+      <td>East</td>
+      <td>please check defective product</td>
+      <td>Product</td>
+      <td>18.300</td>
+      <td>Product</td>
+      <td>Neutral</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>2026-06-01</td>
+      <td>South</td>
+      <td>very frustrated tracking unavailable</td>
+      <td>Delivery</td>
+      <td>21.800</td>
+      <td>Delivery</td>
+      <td>Negative</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>2026-05-01</td>
+      <td>West</td>
+      <td>very frustrated broken item</td>
+      <td>Product</td>
+      <td>19.200</td>
+      <td>Product</td>
+      <td>Negative</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>2026-04-01</td>
+      <td>East</td>
+      <td>very frustrated tracking unavailable</td>
+      <td>Delivery</td>
+      <td>11.200</td>
+      <td>Delivery</td>
+      <td>Negative</td>
+    </tr>
+  </tbody>
+</table></div></section><footer>Generated reference implementation • Demonstration only; not original project evidence or production telemetry.</footer></div><script>document.getElementById('filter').addEventListener('input',e=>{let q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(r=>r.hidden=!r.innerText.toLowerCase().includes(q));});</script></body></html>

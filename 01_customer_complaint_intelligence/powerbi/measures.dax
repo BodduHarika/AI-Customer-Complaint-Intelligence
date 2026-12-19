@@ -1,0 +1,4 @@
+-- Name your imported table records. Create each measure separately.
+Tickets = COUNTROWS(records)
+Mean Resolution = AVERAGE(records[resolution_hours])
+Negative Tickets = CALCULATE(COUNTROWS(records), records[sentiment] = "Negative")

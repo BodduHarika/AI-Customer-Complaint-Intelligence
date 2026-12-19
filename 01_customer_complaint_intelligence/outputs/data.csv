@@ -1,0 +1,361 @@
+ticket_id,month,region,message,actual_category,resolution_hours,predicted_category,sentiment
+1,2026-03-01,West,very frustrated unexpected fee,Billing,22.6,Billing,Negative
+2,2026-05-01,West,please check no reply,Support,13.2,Support,Neutral
+3,2026-05-01,East,thank you for resolving long wait,Support,24.8,Support,Positive
+4,2026-06-01,North,very frustrated package late,Delivery,21.9,Delivery,Negative
+5,2026-01-01,West,very frustrated unexpected fee,Billing,12.1,Billing,Negative
+6,2026-03-01,North,very frustrated broken item,Product,17.0,Product,Negative
+7,2026-03-01,South,thank you for resolving damaged goods,Product,7.7,Product,Positive
+8,2026-05-01,South,very frustrated broken item,Product,7.7,Product,Negative
+9,2026-04-01,East,please check defective product,Product,18.3,Product,Neutral
+10,2026-06-01,South,very frustrated tracking unavailable,Delivery,21.8,Delivery,Negative
+11,2026-05-01,West,very frustrated broken item,Product,19.2,Product,Negative
+12,2026-04-01,East,very frustrated tracking unavailable,Delivery,11.2,Delivery,Negative
+13,2026-06-01,East,very frustrated delivery delayed,Delivery,10.8,Delivery,Negative
+14,2026-05-01,South,very frustrated ticket unresolved,Support,10.7,Support,Negative
+15,2026-06-01,West,very frustrated broken item,Product,6.1,Product,Negative
+16,2026-03-01,East,very frustrated defective product,Product,10.1,Product,Negative
+17,2026-03-01,West,very frustrated damaged goods,Product,8.6,Product,Negative
+18,2026-05-01,South,please check charged twice,Billing,9.9,Billing,Neutral
+19,2026-03-01,South,please check broken item,Product,12.5,Product,Neutral
+20,2026-06-01,North,very frustrated ticket unresolved,Support,5.2,Support,Negative
+21,2026-03-01,South,please check tracking unavailable,Delivery,27.0,Delivery,Neutral
+22,2026-05-01,South,very frustrated delivery delayed,Delivery,7.0,Delivery,Negative
+23,2026-05-01,South,very frustrated wrong invoice,Billing,15.4,Billing,Negative
+24,2026-03-01,East,please check tracking unavailable,Delivery,15.3,Delivery,Neutral
+25,2026-04-01,North,very frustrated payment failed,Billing,14.9,Billing,Negative
+26,2026-04-01,North,very frustrated wrong invoice,Billing,29.2,Billing,Negative
+27,2026-06-01,East,thank you for resolving broken item,Product,5.0,Product,Positive
+28,2026-03-01,South,thank you for resolving package late,Delivery,16.1,Delivery,Positive
+29,2026-03-01,West,very frustrated missing parcel,Delivery,6.8,Delivery,Negative
+30,2026-04-01,East,very frustrated defective product,Product,8.9,Product,Negative
+31,2026-04-01,North,thank you for resolving tracking unavailable,Delivery,6.5,Delivery,Positive
+32,2026-02-01,East,very frustrated ticket unresolved,Support,33.6,Support,Negative
+33,2026-06-01,North,thank you for resolving package late,Delivery,6.9,Delivery,Positive
+34,2026-03-01,West,please check long wait,Support,7.2,Support,Neutral
+35,2026-06-01,South,very frustrated long wait,Support,8.7,Support,Negative
+36,2026-06-01,West,very frustrated agent unresponsive,Support,14.8,Support,Negative
+37,2026-01-01,East,thank you for resolving incorrect product,Product,27.1,Product,Positive
+38,2026-06-01,North,very frustrated delivery delayed,Delivery,30.2,Delivery,Negative
+39,2026-01-01,North,very frustrated unexpected fee,Billing,32.9,Billing,Negative
+40,2026-05-01,West,very frustrated agent unresponsive,Support,28.4,Support,Negative
+41,2026-03-01,East,thank you for resolving incorrect product,Product,12.0,Product,Positive
+42,2026-01-01,East,very frustrated charged twice,Billing,2.6,Billing,Negative
+43,2026-03-01,North,very frustrated damaged goods,Product,10.8,Product,Negative
+44,2026-03-01,North,very frustrated payment failed,Billing,17.7,Billing,Negative
+45,2026-04-01,East,very frustrated defective product,Product,27.5,Product,Negative
+46,2026-04-01,East,very frustrated incorrect product,Product,14.8,Product,Negative
+47,2026-01-01,West,very frustrated agent unresponsive,Support,35.3,Support,Negative
+48,2026-04-01,West,very frustrated no reply,Support,16.1,Support,Negative
+49,2026-03-01,North,please check tracking unavailable,Delivery,12.0,Delivery,Neutral
+50,2026-02-01,South,very frustrated incorrect product,Product,7.4,Product,Negative
+51,2026-04-01,North,very frustrated incorrect product,Product,5.3,Product,Negative
+52,2026-06-01,North,very frustrated incorrect product,Product,10.5,Product,Negative
+53,2026-06-01,North,very frustrated unexpected fee,Billing,20.7,Billing,Negative
+54,2026-03-01,North,very frustrated wrong invoice,Billing,11.5,Billing,Negative
+55,2026-03-01,East,very frustrated charged twice,Billing,23.4,Billing,Negative
+56,2026-05-01,West,very frustrated defective product,Product,8.3,Product,Negative
+57,2026-02-01,North,very frustrated package late,Delivery,30.7,Delivery,Negative
+58,2026-06-01,East,very frustrated package late,Delivery,6.2,Delivery,Negative
+59,2026-05-01,North,thank you for resolving charged twice,Billing,22.4,Billing,Positive
+60,2026-04-01,West,please check unexpected fee,Billing,13.8,Billing,Neutral
+61,2026-02-01,East,very frustrated agent unresponsive,Support,29.3,Support,Negative
+62,2026-02-01,South,very frustrated defective product,Product,10.5,Product,Negative
+63,2026-03-01,South,very frustrated wrong invoice,Billing,21.7,Billing,Negative
+64,2026-02-01,South,please check missing parcel,Delivery,27.0,Delivery,Neutral
+65,2026-03-01,East,very frustrated defective product,Product,33.2,Product,Negative
+66,2026-05-01,East,very frustrated unexpected fee,Billing,8.4,Billing,Negative
+67,2026-04-01,West,please check charged twice,Billing,13.9,Billing,Neutral
+68,2026-04-01,North,please check agent unresponsive,Support,4.2,Support,Neutral
+69,2026-03-01,East,please check incorrect product,Product,19.2,Product,Neutral
+70,2026-05-01,East,very frustrated incorrect product,Product,8.6,Product,Negative
+71,2026-01-01,East,very frustrated charged twice,Billing,2.0,Billing,Negative
+72,2026-04-01,South,please check no reply,Support,18.8,Support,Neutral
+73,2026-05-01,South,please check agent unresponsive,Support,9.2,Support,Neutral
+74,2026-05-01,West,thank you for resolving long wait,Support,15.7,Support,Positive
+75,2026-06-01,North,very frustrated long wait,Support,23.3,Support,Negative
+76,2026-02-01,East,please check long wait,Support,7.7,Support,Neutral
+77,2026-04-01,West,very frustrated long wait,Support,21.6,Support,Negative
+78,2026-06-01,East,please check package late,Delivery,2.8,Delivery,Neutral
+79,2026-01-01,South,very frustrated payment failed,Billing,4.1,Billing,Negative
+80,2026-01-01,South,very frustrated defective product,Product,18.1,Product,Negative
+81,2026-01-01,West,thank you for resolving agent unresponsive,Support,9.8,Support,Positive
+82,2026-01-01,East,thank you for resolving charged twice,Billing,14.5,Billing,Positive
+83,2026-02-01,North,very frustrated no reply,Support,11.9,Support,Negative
+84,2026-02-01,East,thank you for resolving broken item,Product,11.3,Product,Positive
+85,2026-06-01,West,very frustrated charged twice,Billing,4.5,Billing,Negative
+86,2026-06-01,West,please check charged twice,Billing,15.0,Billing,Neutral
+87,2026-03-01,North,very frustrated incorrect product,Product,27.7,Product,Negative
+88,2026-05-01,East,very frustrated unexpected fee,Billing,7.3,Billing,Negative
+89,2026-05-01,East,thank you for resolving payment failed,Billing,16.8,Billing,Positive
+90,2026-03-01,East,thank you for resolving charged twice,Billing,22.4,Billing,Positive
+91,2026-04-01,South,thank you for resolving broken item,Product,17.1,Product,Positive
+92,2026-02-01,West,very frustrated damaged goods,Product,10.7,Product,Negative
+93,2026-03-01,West,very frustrated ticket unresolved,Support,16.7,Support,Negative
+94,2026-01-01,North,very frustrated long wait,Support,13.9,Support,Negative
+95,2026-05-01,East,very frustrated wrong invoice,Billing,13.1,Billing,Negative
+96,2026-06-01,East,very frustrated wrong invoice,Billing,6.1,Billing,Negative
+97,2026-01-01,North,very frustrated missing parcel,Delivery,6.9,Delivery,Negative
+98,2026-04-01,East,very frustrated ticket unresolved,Support,19.1,Support,Negative
+99,2026-04-01,East,very frustrated delivery delayed,Delivery,47.8,Delivery,Negative
+100,2026-01-01,West,thank you for resolving damaged goods,Product,12.9,Product,Positive
+101,2026-04-01,West,very frustrated tracking unavailable,Delivery,19.5,Delivery,Negative
+102,2026-04-01,South,very frustrated broken item,Product,11.0,Product,Negative
+103,2026-03-01,West,very frustrated payment failed,Billing,4.5,Billing,Negative
+104,2026-05-01,North,very frustrated agent unresponsive,Support,44.5,Support,Negative
+105,2026-01-01,East,please check missing parcel,Delivery,11.1,Delivery,Neutral
+106,2026-05-01,East,very frustrated package late,Delivery,19.6,Delivery,Negative
+107,2026-06-01,East,thank you for resolving tracking unavailable,Delivery,7.3,Delivery,Positive
+108,2026-06-01,South,very frustrated agent unresponsive,Support,29.1,Support,Negative
+109,2026-06-01,North,very frustrated wrong invoice,Billing,7.0,Billing,Negative
+110,2026-02-01,South,very frustrated broken item,Product,9.4,Product,Negative
+111,2026-02-01,North,very frustrated long wait,Support,7.7,Support,Negative
+112,2026-05-01,West,please check ticket unresolved,Support,15.1,Support,Neutral
+113,2026-06-01,West,very frustrated ticket unresolved,Support,18.4,Support,Negative
+114,2026-03-01,West,very frustrated no reply,Support,8.1,Support,Negative
+115,2026-06-01,East,very frustrated missing parcel,Delivery,7.3,Delivery,Negative
+116,2026-03-01,North,very frustrated incorrect product,Product,22.1,Product,Negative
+117,2026-05-01,South,thank you for resolving package late,Delivery,14.9,Delivery,Positive
+118,2026-02-01,East,very frustrated agent unresponsive,Support,14.9,Support,Negative
+119,2026-06-01,West,very frustrated damaged goods,Product,16.5,Product,Negative
+120,2026-03-01,West,please check tracking unavailable,Delivery,20.1,Delivery,Neutral
+121,2026-06-01,East,very frustrated defective product,Product,15.5,Product,Negative
+122,2026-01-01,North,very frustrated damaged goods,Product,5.4,Product,Negative
+123,2026-06-01,South,thank you for resolving defective product,Product,3.5,Product,Positive
+124,2026-02-01,East,very frustrated unexpected fee,Billing,8.8,Billing,Negative
+125,2026-01-01,South,very frustrated tracking unavailable,Delivery,18.2,Delivery,Negative
+126,2026-04-01,West,please check damaged goods,Product,7.8,Product,Neutral
+127,2026-06-01,North,very frustrated tracking unavailable,Delivery,29.0,Delivery,Negative
+128,2026-02-01,East,very frustrated package late,Delivery,17.6,Delivery,Negative
+129,2026-02-01,North,please check no reply,Support,1.7,Support,Neutral
+130,2026-05-01,East,very frustrated incorrect product,Product,11.0,Product,Negative
+131,2026-05-01,North,very frustrated no reply,Support,18.1,Support,Negative
+132,2026-04-01,South,thank you for resolving tracking unavailable,Delivery,10.8,Delivery,Positive
+133,2026-06-01,East,thank you for resolving payment failed,Billing,3.6,Billing,Positive
+134,2026-03-01,North,very frustrated tracking unavailable,Delivery,32.1,Delivery,Negative
+135,2026-02-01,South,very frustrated package late,Delivery,14.8,Delivery,Negative
+136,2026-06-01,West,thank you for resolving missing parcel,Delivery,7.2,Delivery,Positive
+137,2026-04-01,South,very frustrated tracking unavailable,Delivery,17.7,Delivery,Negative
+138,2026-04-01,East,very frustrated damaged goods,Product,8.3,Product,Negative
+139,2026-03-01,West,very frustrated missing parcel,Delivery,16.7,Delivery,Negative
+140,2026-04-01,South,please check tracking unavailable,Delivery,19.1,Delivery,Neutral
+141,2026-05-01,West,please check ticket unresolved,Support,10.1,Support,Neutral
+142,2026-03-01,East,very frustrated payment failed,Billing,10.2,Billing,Negative
+143,2026-06-01,West,very frustrated defective product,Product,7.7,Product,Negative
+144,2026-06-01,South,very frustrated charged twice,Billing,11.8,Billing,Negative
+145,2026-04-01,South,very frustrated charged twice,Billing,23.9,Billing,Negative
+146,2026-03-01,South,very frustrated package late,Delivery,19.3,Delivery,Negative
+147,2026-01-01,North,please check package late,Delivery,11.7,Delivery,Neutral
+148,2026-04-01,West,very frustrated wrong invoice,Billing,6.6,Billing,Negative
+149,2026-06-01,South,very frustrated wrong invoice,Billing,7.1,Billing,Negative
+150,2026-03-01,North,thank you for resolving long wait,Support,6.1,Support,Positive
+151,2026-02-01,North,very frustrated charged twice,Billing,15.7,Billing,Negative
+152,2026-01-01,North,very frustrated broken item,Product,2.1,Product,Negative
+153,2026-05-01,West,very frustrated payment failed,Billing,14.2,Billing,Negative
+154,2026-06-01,West,very frustrated ticket unresolved,Support,7.3,Support,Negative
+155,2026-06-01,East,very frustrated unexpected fee,Billing,33.9,Billing,Negative
+156,2026-04-01,West,very frustrated no reply,Support,17.3,Support,Negative
+157,2026-05-01,North,very frustrated long wait,Support,16.3,Support,Negative
+158,2026-04-01,East,very frustrated package late,Delivery,32.3,Delivery,Negative
+159,2026-01-01,East,thank you for resolving defective product,Product,13.4,Product,Positive
+160,2026-05-01,East,very frustrated ticket unresolved,Support,5.3,Support,Negative
+161,2026-04-01,East,thank you for resolving broken item,Product,13.4,Product,Positive
+162,2026-01-01,East,very frustrated unexpected fee,Billing,12.1,Billing,Negative
+163,2026-03-01,East,very frustrated delivery delayed,Delivery,3.4,Delivery,Negative
+164,2026-06-01,West,very frustrated payment failed,Billing,13.7,Billing,Negative
+165,2026-05-01,East,very frustrated payment failed,Billing,26.8,Billing,Negative
+166,2026-01-01,South,thank you for resolving tracking unavailable,Delivery,15.2,Delivery,Positive
+167,2026-03-01,South,very frustrated unexpected fee,Billing,8.8,Billing,Negative
+168,2026-03-01,North,please check long wait,Support,6.0,Support,Neutral
+169,2026-06-01,West,please check agent unresponsive,Support,5.9,Support,Neutral
+170,2026-04-01,South,thank you for resolving damaged goods,Product,12.4,Product,Positive
+171,2026-06-01,East,please check ticket unresolved,Support,6.1,Support,Neutral
+172,2026-04-01,North,please check no reply,Support,28.7,Support,Neutral
+173,2026-06-01,South,thank you for resolving package late,Delivery,33.4,Delivery,Positive
+174,2026-03-01,East,very frustrated long wait,Support,21.6,Support,Negative
+175,2026-04-01,South,thank you for resolving payment failed,Billing,22.2,Billing,Positive
+176,2026-02-01,North,very frustrated missing parcel,Delivery,17.1,Delivery,Negative
+177,2026-02-01,North,very frustrated unexpected fee,Billing,12.9,Billing,Negative
+178,2026-06-01,North,very frustrated missing parcel,Delivery,10.3,Delivery,Negative
+179,2026-01-01,South,very frustrated missing parcel,Delivery,20.2,Delivery,Negative
+180,2026-02-01,South,very frustrated long wait,Support,11.6,Support,Negative
+181,2026-01-01,West,thank you for resolving tracking unavailable,Delivery,6.2,Delivery,Positive
+182,2026-06-01,South,very frustrated agent unresponsive,Support,10.1,Support,Negative
+183,2026-03-01,East,very frustrated incorrect product,Product,10.3,Product,Negative
+184,2026-03-01,East,please check package late,Delivery,7.5,Delivery,Neutral
+185,2026-01-01,West,very frustrated defective product,Product,12.2,Product,Negative
+186,2026-02-01,West,very frustrated no reply,Support,5.4,Support,Negative
+187,2026-04-01,South,very frustrated unexpected fee,Billing,18.4,Billing,Negative
+188,2026-04-01,West,please check damaged goods,Product,6.9,Product,Neutral
+189,2026-02-01,North,very frustrated agent unresponsive,Support,7.4,Support,Negative
+190,2026-02-01,South,very frustrated unexpected fee,Billing,12.0,Billing,Negative
+191,2026-03-01,North,very frustrated defective product,Product,17.3,Product,Negative
+192,2026-03-01,East,very frustrated incorrect product,Product,6.0,Product,Negative
+193,2026-01-01,West,very frustrated broken item,Product,22.0,Product,Negative
+194,2026-04-01,East,very frustrated wrong invoice,Billing,16.3,Billing,Negative
+195,2026-03-01,South,please check unexpected fee,Billing,17.4,Billing,Neutral
+196,2026-06-01,South,very frustrated long wait,Support,9.8,Support,Negative
+197,2026-05-01,North,please check unexpected fee,Billing,14.4,Billing,Neutral
+198,2026-04-01,West,very frustrated delivery delayed,Delivery,11.4,Delivery,Negative
+199,2026-03-01,North,very frustrated missing parcel,Delivery,12.5,Delivery,Negative
+200,2026-03-01,East,very frustrated unexpected fee,Billing,24.5,Billing,Negative
+201,2026-04-01,West,very frustrated ticket unresolved,Support,4.3,Support,Negative
+202,2026-04-01,North,please check payment failed,Billing,4.8,Billing,Neutral
+203,2026-03-01,East,thank you for resolving ticket unresolved,Support,9.8,Support,Positive
+204,2026-05-01,East,very frustrated tracking unavailable,Delivery,12.5,Delivery,Negative
+205,2026-05-01,West,very frustrated payment failed,Billing,21.3,Billing,Negative
+206,2026-03-01,South,very frustrated missing parcel,Delivery,13.4,Delivery,Negative
+207,2026-05-01,East,please check delivery delayed,Delivery,16.7,Delivery,Neutral
+208,2026-06-01,West,please check broken item,Product,6.5,Product,Neutral
+209,2026-05-01,North,very frustrated charged twice,Billing,19.1,Billing,Negative
+210,2026-06-01,East,very frustrated incorrect product,Product,2.3,Product,Negative
+211,2026-05-01,West,very frustrated delivery delayed,Delivery,15.1,Delivery,Negative
+212,2026-05-01,West,very frustrated agent unresponsive,Support,23.1,Support,Negative
+213,2026-02-01,South,please check unexpected fee,Billing,23.0,Billing,Neutral
+214,2026-05-01,North,very frustrated delivery delayed,Delivery,9.4,Delivery,Negative
+215,2026-01-01,East,thank you for resolving tracking unavailable,Delivery,11.7,Delivery,Positive
+216,2026-05-01,North,very frustrated wrong invoice,Billing,14.6,Billing,Negative
+217,2026-03-01,South,very frustrated missing parcel,Delivery,29.1,Delivery,Negative
+218,2026-03-01,North,very frustrated tracking unavailable,Delivery,6.4,Delivery,Negative
+219,2026-05-01,West,very frustrated unexpected fee,Billing,6.1,Billing,Negative
+220,2026-06-01,North,very frustrated tracking unavailable,Delivery,27.3,Delivery,Negative
+221,2026-04-01,North,thank you for resolving incorrect product,Product,12.1,Product,Positive
+222,2026-02-01,East,thank you for resolving wrong invoice,Billing,4.9,Billing,Positive
+223,2026-04-01,East,very frustrated agent unresponsive,Support,13.4,Support,Negative
+224,2026-01-01,West,thank you for resolving damaged goods,Product,12.8,Product,Positive
+225,2026-02-01,South,thank you for resolving ticket unresolved,Support,24.9,Support,Positive
+226,2026-05-01,South,please check charged twice,Billing,19.9,Billing,Neutral
+227,2026-03-01,South,very frustrated incorrect product,Product,29.5,Product,Negative
+228,2026-02-01,North,thank you for resolving wrong invoice,Billing,14.0,Billing,Positive
+229,2026-02-01,North,very frustrated package late,Delivery,17.4,Delivery,Negative
+230,2026-01-01,North,please check wrong invoice,Billing,11.2,Billing,Neutral
+231,2026-01-01,West,very frustrated package late,Delivery,7.3,Delivery,Negative
+232,2026-03-01,South,very frustrated tracking unavailable,Delivery,26.9,Delivery,Negative
+233,2026-04-01,West,very frustrated tracking unavailable,Delivery,32.9,Delivery,Negative
+234,2026-04-01,West,very frustrated package late,Delivery,19.8,Delivery,Negative
+235,2026-01-01,West,very frustrated package late,Delivery,14.9,Delivery,Negative
+236,2026-02-01,South,please check broken item,Product,14.3,Product,Neutral
+237,2026-03-01,North,thank you for resolving incorrect product,Product,5.8,Product,Positive
+238,2026-01-01,East,please check defective product,Product,7.5,Product,Neutral
+239,2026-04-01,North,very frustrated delivery delayed,Delivery,6.0,Delivery,Negative
+240,2026-02-01,West,very frustrated long wait,Support,4.1,Support,Negative
+241,2026-01-01,East,very frustrated wrong invoice,Billing,5.2,Billing,Negative
+242,2026-03-01,North,very frustrated ticket unresolved,Support,5.0,Support,Negative
+243,2026-06-01,West,very frustrated damaged goods,Product,30.2,Product,Negative
+244,2026-03-01,North,very frustrated incorrect product,Product,36.6,Product,Negative
+245,2026-06-01,North,very frustrated delivery delayed,Delivery,5.2,Delivery,Negative
+246,2026-04-01,West,very frustrated agent unresponsive,Support,8.6,Support,Negative
+247,2026-03-01,South,very frustrated charged twice,Billing,22.0,Billing,Negative
+248,2026-05-01,North,thank you for resolving incorrect product,Product,5.0,Product,Positive
+249,2026-02-01,West,very frustrated delivery delayed,Delivery,13.0,Delivery,Negative
+250,2026-03-01,North,thank you for resolving ticket unresolved,Support,18.1,Support,Positive
+251,2026-06-01,West,very frustrated tracking unavailable,Delivery,9.3,Delivery,Negative
+252,2026-02-01,West,very frustrated missing parcel,Delivery,14.1,Delivery,Negative
+253,2026-04-01,South,very frustrated damaged goods,Product,19.0,Product,Negative
+254,2026-04-01,South,very frustrated incorrect product,Product,9.5,Product,Negative
+255,2026-05-01,West,thank you for resolving damaged goods,Product,12.0,Product,Positive
+256,2026-03-01,South,very frustrated missing parcel,Delivery,16.0,Delivery,Negative
+257,2026-01-01,South,very frustrated missing parcel,Delivery,33.2,Delivery,Negative
+258,2026-06-01,North,very frustrated ticket unresolved,Support,10.0,Support,Negative
+259,2026-06-01,West,please check long wait,Support,19.4,Support,Neutral
+260,2026-06-01,South,thank you for resolving broken item,Product,16.6,Product,Positive
+261,2026-06-01,East,very frustrated broken item,Product,16.5,Product,Negative
+262,2026-02-01,South,please check delivery delayed,Delivery,20.9,Delivery,Neutral
+263,2026-06-01,West,very frustrated no reply,Support,37.3,Support,Negative
+264,2026-03-01,West,very frustrated wrong invoice,Billing,2.4,Billing,Negative
+265,2026-05-01,West,thank you for resolving unexpected fee,Billing,5.9,Billing,Positive
+266,2026-01-01,North,very frustrated incorrect product,Product,19.0,Product,Negative
+267,2026-05-01,East,thank you for resolving payment failed,Billing,26.1,Billing,Positive
+268,2026-06-01,West,very frustrated wrong invoice,Billing,8.5,Billing,Negative
+269,2026-01-01,North,thank you for resolving long wait,Support,16.6,Support,Positive
+270,2026-04-01,East,very frustrated delivery delayed,Delivery,13.2,Delivery,Negative
+271,2026-06-01,East,very frustrated charged twice,Billing,4.1,Billing,Negative
+272,2026-02-01,North,very frustrated agent unresponsive,Support,21.8,Support,Negative
+273,2026-02-01,North,thank you for resolving unexpected fee,Billing,19.5,Billing,Positive
+274,2026-01-01,South,very frustrated damaged goods,Product,17.2,Product,Negative
+275,2026-04-01,North,thank you for resolving tracking unavailable,Delivery,8.2,Delivery,Positive
+276,2026-02-01,West,very frustrated no reply,Support,5.3,Support,Negative
+277,2026-06-01,North,please check package late,Delivery,10.5,Delivery,Neutral
+278,2026-05-01,South,very frustrated damaged goods,Product,22.3,Product,Negative
+279,2026-04-01,South,very frustrated missing parcel,Delivery,6.1,Delivery,Negative
+280,2026-04-01,West,please check no reply,Support,21.3,Support,Neutral
+281,2026-06-01,West,very frustrated tracking unavailable,Delivery,18.4,Delivery,Negative
+282,2026-03-01,East,thank you for resolving incorrect product,Product,1.0,Product,Positive
+283,2026-02-01,South,very frustrated defective product,Product,26.3,Product,Negative
+284,2026-02-01,West,very frustrated no reply,Support,29.4,Support,Negative
+285,2026-02-01,West,very frustrated package late,Delivery,18.9,Delivery,Negative
+286,2026-01-01,North,thank you for resolving no reply,Support,10.9,Support,Positive
+287,2026-01-01,East,very frustrated broken item,Product,15.5,Product,Negative
+288,2026-04-01,West,very frustrated ticket unresolved,Support,41.1,Support,Negative
+289,2026-01-01,North,very frustrated no reply,Support,41.1,Support,Negative
+290,2026-02-01,West,very frustrated no reply,Support,11.7,Support,Negative
+291,2026-02-01,East,please check long wait,Support,21.3,Support,Neutral
+292,2026-05-01,West,very frustrated damaged goods,Product,7.1,Product,Negative
+293,2026-01-01,East,very frustrated long wait,Support,10.1,Support,Negative
+294,2026-06-01,South,very frustrated wrong invoice,Billing,16.5,Billing,Negative
+295,2026-04-01,North,very frustrated charged twice,Billing,42.8,Billing,Negative
+296,2026-05-01,North,very frustrated tracking unavailable,Delivery,17.9,Delivery,Negative
+297,2026-03-01,East,very frustrated no reply,Support,42.3,Support,Negative
+298,2026-05-01,East,please check missing parcel,Delivery,8.2,Delivery,Neutral
+299,2026-03-01,East,please check long wait,Support,5.3,Support,Neutral
+300,2026-03-01,North,please check agent unresponsive,Support,24.8,Support,Neutral
+301,2026-05-01,South,thank you for resolving payment failed,Billing,10.4,Billing,Positive
+302,2026-02-01,West,very frustrated missing parcel,Delivery,16.2,Delivery,Negative
+303,2026-05-01,South,very frustrated broken item,Product,16.2,Product,Negative
+304,2026-05-01,East,very frustrated wrong invoice,Billing,6.4,Billing,Negative
+305,2026-04-01,East,please check missing parcel,Delivery,20.0,Delivery,Neutral
+306,2026-03-01,South,very frustrated tracking unavailable,Delivery,16.2,Delivery,Negative
+307,2026-06-01,West,very frustrated missing parcel,Delivery,37.2,Delivery,Negative
+308,2026-05-01,South,very frustrated package late,Delivery,2.8,Delivery,Negative
+309,2026-03-01,South,thank you for resolving no reply,Support,10.9,Support,Positive
+310,2026-03-01,West,very frustrated no reply,Support,11.9,Support,Negative
+311,2026-05-01,North,very frustrated missing parcel,Delivery,2.4,Delivery,Negative
+312,2026-05-01,East,very frustrated missing parcel,Delivery,5.9,Delivery,Negative
+313,2026-01-01,West,please check agent unresponsive,Support,7.1,Support,Neutral
+314,2026-01-01,South,very frustrated unexpected fee,Billing,12.5,Billing,Negative
+315,2026-06-01,East,very frustrated no reply,Support,18.4,Support,Negative
+316,2026-04-01,West,very frustrated charged twice,Billing,10.6,Billing,Negative
+317,2026-05-01,North,very frustrated payment failed,Billing,21.1,Billing,Negative
+318,2026-02-01,East,very frustrated incorrect product,Product,6.0,Product,Negative
+319,2026-04-01,South,thank you for resolving defective product,Product,20.2,Product,Positive
+320,2026-04-01,West,please check long wait,Support,13.2,Support,Neutral
+321,2026-04-01,East,very frustrated broken item,Product,2.2,Product,Negative
+322,2026-05-01,West,very frustrated charged twice,Billing,8.4,Billing,Negative
+323,2026-02-01,North,very frustrated delivery delayed,Delivery,6.8,Delivery,Negative
+324,2026-04-01,East,please check missing parcel,Delivery,8.2,Delivery,Neutral
+325,2026-02-01,West,very frustrated wrong invoice,Billing,30.8,Billing,Negative
+326,2026-03-01,South,very frustrated unexpected fee,Billing,4.8,Billing,Negative
+327,2026-02-01,West,very frustrated missing parcel,Delivery,11.6,Delivery,Negative
+328,2026-01-01,South,very frustrated long wait,Support,14.0,Support,Negative
+329,2026-03-01,West,very frustrated long wait,Support,16.2,Support,Negative
+330,2026-03-01,West,very frustrated charged twice,Billing,25.4,Billing,Negative
+331,2026-01-01,North,please check no reply,Support,16.6,Support,Neutral
+332,2026-04-01,West,very frustrated long wait,Support,13.2,Support,Negative
+333,2026-06-01,South,please check unexpected fee,Billing,13.4,Billing,Neutral
+334,2026-01-01,East,please check damaged goods,Product,9.9,Product,Neutral
+335,2026-05-01,East,very frustrated broken item,Product,25.3,Product,Negative
+336,2026-05-01,North,thank you for resolving incorrect product,Product,18.2,Product,Positive
+337,2026-03-01,West,very frustrated delivery delayed,Delivery,3.5,Delivery,Negative
+338,2026-03-01,South,thank you for resolving incorrect product,Product,12.5,Product,Positive
+339,2026-04-01,South,very frustrated unexpected fee,Billing,13.3,Billing,Negative
+340,2026-04-01,West,very frustrated no reply,Support,14.5,Support,Negative
+341,2026-02-01,East,very frustrated unexpected fee,Billing,16.5,Billing,Negative
+342,2026-06-01,East,very frustrated broken item,Product,9.4,Product,Negative
+343,2026-05-01,West,very frustrated package late,Delivery,15.5,Delivery,Negative
+344,2026-03-01,East,very frustrated tracking unavailable,Delivery,12.1,Delivery,Negative
+345,2026-02-01,North,thank you for resolving payment failed,Billing,17.0,Billing,Positive
+346,2026-03-01,North,very frustrated broken item,Product,6.1,Product,Negative
+347,2026-06-01,East,please check payment failed,Billing,35.7,Billing,Neutral
+348,2026-01-01,West,very frustrated payment failed,Billing,9.1,Billing,Negative
+349,2026-02-01,West,very frustrated damaged goods,Product,14.4,Product,Negative
+350,2026-02-01,North,very frustrated defective product,Product,23.8,Product,Negative
+351,2026-01-01,North,thank you for resolving package late,Delivery,14.1,Delivery,Positive
+352,2026-01-01,East,please check ticket unresolved,Support,12.6,Support,Neutral
+353,2026-03-01,South,please check delivery delayed,Delivery,22.3,Delivery,Neutral
+354,2026-05-01,South,please check charged twice,Billing,10.4,Billing,Neutral
+355,2026-06-01,East,very frustrated incorrect product,Product,8.0,Product,Negative
+356,2026-05-01,North,very frustrated incorrect product,Product,8.0,Product,Negative
+357,2026-02-01,South,very frustrated wrong invoice,Billing,19.2,Billing,Negative
+358,2026-06-01,North,very frustrated delivery delayed,Delivery,5.9,Delivery,Negative
+359,2026-05-01,South,very frustrated ticket unresolved,Support,12.2,Support,Negative
+360,2026-05-01,East,very frustrated broken item,Product,10.0,Product,Negative
